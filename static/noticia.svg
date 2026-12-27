@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Notícia regional">
+<rect width="640" height="360" fill="#dcebe2"/>
+<rect x="235" y="85" width="170" height="150" rx="12" fill="#17654d"/>
+<path d="M260 115h120M260 143h120M260 171h120M260 199h80" stroke="#eaf4ed" stroke-width="9" stroke-linecap="round"/>
+<text x="320" y="280" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="24" fill="#164b38" letter-spacing="3">REGIONAL</text>
+</svg>
